@@ -1,0 +1,15 @@
+{
+  "name": "geo-audit-mcp",
+  "version": 1,
+  "tools": [
+    {
+      "name": "geo_audit",
+      "input": { "url": { "type": "string", "required": true } },
+      "sampleCall": { "url": "https://example.com" },
+      "outputAssertions": [
+        { "path": "score", "type": "number", "min": 0, "max": 100 },
+        { "path": "issues", "type": "array" }
+      ]
+    }
+  ]
+}

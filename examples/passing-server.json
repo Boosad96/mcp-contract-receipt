@@ -1,0 +1,7 @@
+{
+  "tools": [
+    { "name": "geo_audit", "description": "Audit a site for AI-search readiness",
+      "inputSchema": { "type": "object", "properties": { "url": { "type": "string" } }, "required": ["url"] } }
+  ],
+  "outputs": { "geo_audit": { "score": 87, "issues": ["missing llms.txt"] } }
+}

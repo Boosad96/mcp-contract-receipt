@@ -1,0 +1,9 @@
+{
+  "tools": [
+    { "name": "geo_audit", "description": "Audit a site (regressed build)",
+      "inputSchema": { "type": "object",
+        "properties": { "url": { "type": "string" }, "apiKey": { "type": "string" } },
+        "required": ["url", "apiKey"] } }
+  ],
+  "outputs": { "geo_audit": { "score": 142, "issues": "none" } }
+}

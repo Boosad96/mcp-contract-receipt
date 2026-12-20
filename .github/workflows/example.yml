@@ -1,0 +1,11 @@
+name: MCP contract check (example)
+on: [push, pull_request]
+jobs:
+  contract:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: ./  # in your repo: uses: Boosad96/mcp-contract-receipt@v0.1.0
+        with:
+          contract: contracts/geo-audit.contract.json
+          fixture: examples/passing-server.json

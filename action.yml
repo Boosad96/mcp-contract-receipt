@@ -1,0 +1,27 @@
+name: "MCP Contract Receipt"
+description: "Contract testing for MCP servers: catch breaking tool schemas and incorrect outputs, write a regression receipt."
+inputs:
+  contract:
+    description: "Path to contract JSON"
+    required: true
+  fixture:
+    description: "Path to tools/outputs fixture JSON (or use command)"
+    required: false
+  command:
+    description: "Command that starts your MCP server over stdio"
+    required: false
+runs:
+  using: "composite"
+  steps:
+    - uses: actions/setup-node@v4
+      with: { node-version: "20" }
+    - shell: bash
+      run: |
+        if [ -n "${{ inputs.fixture }}" ]; then
+          node "${{ github.action_path }}/bin/cli.js" check --contract "${{ inputs.contract }}" --fixture "${{ inputs.fixture }}" --receipt receipts
+        else
+          node "${{ github.action_path }}/bin/cli.js" check --contract "${{ inputs.contract }}" --command "${{ inputs.command }}" --receipt receipts
+        fi
+    - uses: actions/upload-artifact@v4
+      if: always()
+      with: { name: mcp-contract-receipt, path: receipts }

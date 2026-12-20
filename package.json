@@ -1,0 +1,11 @@
+{
+  "name": "mcp-contract-receipt",
+  "version": "0.1.0",
+  "description": "Open-source contract testing and regression receipts for MCP servers. Catch breaking tool schemas and incorrect tool outputs before deployment.",
+  "type": "module",
+  "license": "MIT",
+  "bin": { "mcp-contract-receipt": "bin/cli.js" },
+  "scripts": { "test": "node --test test/core.test.js", "demo": "node bin/cli.js check --contract contracts/geo-audit.contract.json --fixture examples/passing-server.json --receipt receipts" },
+  "keywords": ["mcp","model-context-protocol","contract-testing","ai-agents","github-actions","regression-testing","json-schema","agent-skills","schema-drift"],
+  "engines": { "node": ">=18" }
+}

@@ -1,6 +1,7 @@
 # mcp-contract-receipt — MCP Server Contract Testing & Regression Receipts
 
 **Know when an AI-generated update breaks your MCP server's promises.**
+> Rattle-inspired verified AI code: contract-first coding for MCP, inspired by Anthropic Rattle. Unofficial; not Rattle itself, not affiliated with Anthropic.
 
 Open-source **MCP server contract testing**: catch **breaking tool schema changes**, **schema drift**, and **incorrect tool outputs** before deployment — with a timestamped JSON + Markdown **receipt** for every check. Zero dependencies, Node ≥ 18.
 

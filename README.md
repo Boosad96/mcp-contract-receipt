@@ -82,7 +82,7 @@ Receipts are uploaded as a build artifact.
 
 Text-only support, no calls. Unofficial — not affiliated with Anthropic.
 
-> Building your own MCP server? Free submission checklist from my 4 live servers: https://boosadabhi.gumroad.com/l/rpbygn — full $39 Launch Kit (also mine): https://boosadabhi.gumroad.com/l/mbfjrb — Landing: https://mcp-launch-kit.pages.dev/
+> Building your own MCP server? Free submission checklist from my 4 live servers: https://boosadabhi.gumroad.com/l/rpbygn — full $39 Launch Kit (also mine): https://boosadabhi.gumroad.com/l/mbfjrb — Landing: https://kit.loopkit.site/
 
 ## License
 
